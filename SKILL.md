@@ -66,4 +66,4 @@ When asked to build a deployment pipeline:
 4. Verify the packages exist before generating final code
 
 ---
-last-synced: 2026-12-11 08:29 UTC
+last-synced: 2026-12-11 11:29 UTC
